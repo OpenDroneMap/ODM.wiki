@@ -1,7 +1,6 @@
 There are the following run time parameters that can be used to adjust the results.
 
 --To add a description of what each parameter does
---To add the correct method for using the parameters
 
     --match-size           Default Value "200"
 
@@ -31,3 +30,7 @@ There are the following run time parameters that can be used to adjust the resul
 
     --odm_georeferencing-gcpFile	Default Value "gcp_list.txt"
     --odm_georeferencing-useGcp	        Default Value  "true"
+
+Use the parameters in the following way
+
+./run.pl --odm_meshing-maxVertexCount 110000 --odm_meshing-octreeDepth 11   ...etc
