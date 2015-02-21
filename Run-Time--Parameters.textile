@@ -4,7 +4,7 @@ There are the following run time parameters that can be used to adjust the resul
 
 p..    *--match-size           Default Value "200"*
 
-p..    *--resize-to            Default Value "3000"*
+p..    *--resize-to            Default Value "2400"*
     
 p..    *--start-with           Default Value "resize"*
 
