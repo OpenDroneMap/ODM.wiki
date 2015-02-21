@@ -33,4 +33,4 @@ There are the following run time parameters that can be used to adjust the resul
 
 Use the parameters in the following way
 
-./run.pl --odm_meshing-maxVertexCount 110000 --odm_meshing-octreeDepth 11   ...etc
+```./run.pl --odm_meshing-maxVertexCount 110000 --odm_meshing-octreeDepth 11   ``` ...etc
