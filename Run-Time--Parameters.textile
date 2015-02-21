@@ -1,0 +1,61 @@
+There are the following run time parameters that can be used to adjust the results.
+
++Todo- add a description of what each parameter does+
+
+p..    *--match-size           Default Value "200"*
+
+p..    *--resize-to            Default Value "1200"*
+    
+p..    *--start-with           Default Value "resize"*
+
+p..    *--end-with             Default Value "odm_orthophoto"*
+    
+p..    *--cmvs-maxImages       Default Value 100*
+	
+p..    *--matcher-ratio        Default Value  0.6*
+
+p..    *--matcher-threshold    Default Value  2.0*
+    
+p..    *--pmvs-level           Default Value  1*
+
+p..    *--pmvs-csize           Default Value  2*
+
+p..    *--pmvs-threshold       Default Value  0.7*
+
+p..    *--pmvs-wsize           Default Value  7*
+
+p..    *--pmvs-minImageNum     Default Value  3*
+
+p..    *--odm_meshing-maxVertexCount  Default Value  100000*
+
+
+p..    *--odm_meshing-octreeDepth     Default Value  9*  
+The higher the value for the octree-depth is chosen the more detailed results you will get. This is because the deeper the marching cubes algorithm goes the finer gets the granularity of the voxelgrid. On the other hand with noisy data you keep vertices in the generated mesh that are outliners but the algorithm doesn’t detect them as such. So a low value (between 5 and 7) provides a smoothing but you will lose detail. The higher the depth-value the higher is the resulting amount of vertices of the generated mesh but with more noise.  
+
+
+p..    *--odm_meshing-samplesPerNode  Default Value  1*  
+Specifies the minimum number of sample points that should fall within an octree node as the octree construction is adapted to sampling density. For noise-free data: [1.0 to 5.0], noisy data: [15.0 to 20.0]  
+
+
+p..    *--odm_meshing-solverDivide    Default Value  9*  
+Specifies depth at which a block Gauss-Seidel solver is used to solve Laplacian equation.  
+
+    *--odm_texturing-textureResolution   Default Value  4096*
+
+    *--odm_texturing-textureWithSize     Default Value  3600*
+
+    *--odm_georeferencing-gcpFile	Default Value "gcp_list.txt"*
+
+    *--odm_georeferencing-useGcp	Default Value  "true"*
+The format of the GCP file is simple. The header line is a description of the coordinate system (nothing formal here). Subsequent lines are the X, Y & Z coordinate in your coordinate system, your associated pixel and line number in the image, and the image name itself:
+
+example
+WGS84 UTM 17N
+306285.997948 4545379.373772 218.375076 755 1159 IMG_0541.jpg
+306086.87645 4545305.068275 220.971863 1874 1508 IMG_0548.jpg
+306286.079002 4545211.102966 222.374451 1650 2381 IMG_0605.jpg
+"Link":https://smathermather.wordpress.com/2015/02/04/opendronemap-orthophotos-and-gcps/
+
+Use the parameters in the following way
+
+```./run.pl --odm_meshing-maxVertexCount 110000 --odm_meshing-octreeDepth 11   ``` ...etc
