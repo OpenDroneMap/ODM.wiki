@@ -14,7 +14,9 @@ Git Clone the repository
 
 Check that the install script ends with script finished or something went wrong
 
-An overview of installing and running OpenDroneMap on Ubuntu can be found here: https://www.youtube.com/watch?v=e2qp3o8caPs
+An overview of installing and running OpenDroneMap on Ubuntu can be found here:
+
+https://www.youtube.com/watch?v=e2qp3o8caPs
 
 and here:
 
