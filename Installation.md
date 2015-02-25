@@ -1,6 +1,6 @@
 How to install OpenDroneMap
 
-Requires Ubuntu 12.04
+Requires Ubuntu 12.04 or 14.04.
 
 Install Git tools
 
