@@ -1,3 +1,5 @@
+# Running ODM without Ground Control
+
 To run OpenDroneMap on your images move to a directory of images and run the following command:
 
     ../OpenDroneMap/run.pl
