@@ -11,6 +11,7 @@ then the run script
 Sit back, grab a coffee and wait
 
 -------
+# Running ODM with Ground Control
 
 You may also use OpenDroneMap with ground control, in which case you need to create ground control point file.
 
