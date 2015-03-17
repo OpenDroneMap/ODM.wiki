@@ -7,8 +7,10 @@ p..    *--match-size           Default Value "200"*
 p..    *--resize-to            Default Value "2400"*
     
 p..    *--start-with           Default Value "resize"*
+See --end-with
 
 p..    *--end-with             Default Value "odm_orthophoto"*
+resize getKeypoints match bundler cmvs pmvs odm_meshing odm_texturing odm_georeferencing odm_orthophoto
     
 p..    *--cmvs-maxImages       Default Value 100*
 	
