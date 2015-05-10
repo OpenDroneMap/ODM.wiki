@@ -37,17 +37,17 @@ class OpenDroneMap():
    
      ($args{"--start-with"}) 
 
-    def resize(self)
+    def resize(self):
 
-     "getKeypoints" { getKeypoints(); }
+    def getKeypoints(self):
 
-     "match" { match(); }
+    def match(self):
 
-     "bundler" { bundler(); }
+    def bundler(self):
 
-     "cmvs" { cmvs(); }
+    def cmvs(self):
 
-     "pmvs" { pmvs(); }
+    def pmvs(self):
 
      "odm_meshing" { odm_meshing(); }
 
