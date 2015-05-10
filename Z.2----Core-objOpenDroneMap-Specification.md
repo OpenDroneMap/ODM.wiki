@@ -1,10 +1,8 @@
 `class ODMImage():`
 
-`
-***
-def __init__(self,path):`
+`def __init__(self,path):`
 
-`    return odmImage`
+`   return odmImage`
 
 `class ODMParameterSet():`
 
