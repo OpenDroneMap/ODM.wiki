@@ -1,48 +1,57 @@
-`class ODMImage():`
+class ODMImage():
+    def __init__(self,path):
 
-`def __init__(self,path):`
+    return odmImage
 
-`   return odmImage`
+class ODMParameterSet():
 
-`class ODMParameterSet():`
+    def __init__(self, pathToInputParamFile):
 
-`    def __init__(self, pathToInputParamFile):`
+		--XML format?--
 
-`    --XML format?--`
-
-`    return objParameters`    
+    return objParameters    
 
 
-`class OpenDroneMap():`
+class OpenDroneMap():
 
-`    def __init__(self, objModel, objParameters, dictImages)`
+    def __init__(self, objModel, pathParameterFile, pathImageFolder)
+		if(objModel):
+		    #  We are doing an update on an existing model
+		else:
+            #   New Model object as file based object (pickle or XML?)		
+	    #
+		#
+		
+		listImages = []
+		# parse & populate for input folder
+		# logic for testing valid input
+		
+		self.dictImages = 
+	
+        self.ParseArgs()
 
-`         parseArgs();`
+        self.PrepareObjects()
 
-`         prepareObjects();`
+        chdir($jobOptions{jobDir})
+   
+     ($args{"--start-with"}) 
 
-`     chdir($jobOptions{jobDir});`
+    def resize(self)
 
-`     ($args{"--start-with"}) {`
+     "getKeypoints" { getKeypoints(); }
 
-`     "resize" { resize(); }`
+     "match" { match(); }
 
-`     "getKeypoints" { getKeypoints(); }`
+     "bundler" { bundler(); }
 
-`     "match" { match(); }`
+     "cmvs" { cmvs(); }
 
-`     "bundler" { bundler(); }`
+     "pmvs" { pmvs(); }
 
-`     "cmvs" { cmvs(); }`
+     "odm_meshing" { odm_meshing(); }
 
-`     "pmvs" { pmvs(); }`
+     "odm_texturing" { odm_texturing(); }
 
-`     "odm_meshing" { odm_meshing(); }`
+     "odm_georeferencing" { odm_georeferencing(); }
 
-`     "odm_texturing" { odm_texturing(); }`
-
-`     "odm_georeferencing" { odm_georeferencing(); }`
-
-`     "odm_orthophoto" { odm_orthophoto(); }`
-
-``
+     "odm_orthophoto" { odm_orthophoto(); }
