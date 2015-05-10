@@ -33,9 +33,9 @@ class OpenDroneMap():
 
         self.PrepareObjects()
 
-        chdir($jobOptions{jobDir})
+        #--->| chdir($jobOptions{jobDir})
    
-     ($args{"--start-with"}) 
+        #--->|($args{"--start-with"}) 
 
     def resize(self):
 
