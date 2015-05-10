@@ -49,10 +49,32 @@ class OpenDroneMap():
 
     def pmvs(self):
 
-    def odm_meshing(self):
+     def odm_meshing(self):
 
     def odm_texturing(self):
-
+  
     def odm_georeferencing(self):
-
+    
     def odm_orthophoto(self):
+
+    def RunODM(self):
+
+        self.resize(self):
+
+        self.getKeypoints(self):
+
+        self.match(self):
+
+        self.bundler(self):
+
+        self.cmvs(self):
+
+        self.pmvs(self):
+
+        self.odm_meshing(self):
+
+        self.odm_texturing(self):
+  
+        self.odm_georeferencing(self):
+    
+        self.odm_orthophoto(self):           
