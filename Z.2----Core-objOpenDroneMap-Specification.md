@@ -1,4 +1,14 @@
-class Open Drone Map
+class ODMImage():
+    def __init__(self,path):
+    return odmImage
+
+class ODMParameterSet():
+    def __init__(self, pathToInputParamFile):
+      ~~~XML format?~~~
+
+
+
+class OpenDroneMap():
 
  parseArgs();
  prepareObjects();
