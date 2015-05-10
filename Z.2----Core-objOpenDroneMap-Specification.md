@@ -78,3 +78,9 @@ class OpenDroneMap():
         self.odm_georeferencing(self):
     
         self.odm_orthophoto(self):           
+  
+    def Export_objODM(self,pathToExportLocation,exportParams=None):
+        if exportParams:
+            #parse params
+         
+        #Export objODM
