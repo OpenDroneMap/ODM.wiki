@@ -1,8 +1,8 @@
 `class ODMImage():`
 
-    `def __init__(self,path):`
+`    def __init__(self,path):`
 
-    `return odmImage`
+`    return odmImage`
 
 `class ODMParameterSet():`
 
@@ -14,33 +14,35 @@
 
 
 `class OpenDroneMap():`
-`    def __init__(self, objModel, objParameters, dictImages)
- `parseArgs();`
 
- `prepareObjects();`
+`    def __init__(self, objModel, objParameters, dictImages)`
 
- `chdir($jobOptions{jobDir});`
+`    parseArgs();`
 
- `switch ($args{"--start-with"}) {`
+`    prepareObjects();`
 
-  `case "resize" { resize(); }`
+`    chdir($jobOptions{jobDir});`
 
-  `case "getKeypoints" { getKeypoints(); }`
+`    switch ($args{"--start-with"}) {`
 
-  `case "match" { match(); }`
+`    case "resize" { resize(); }`
 
-  `case "bundler" { bundler(); }`
+`    case "getKeypoints" { getKeypoints(); }`
 
-  `case "cmvs" { cmvs(); }`
+`    case "match" { match(); }`
 
-  `case "pmvs" { pmvs(); }`
+`    case "bundler" { bundler(); }`
 
-  `case "odm_meshing" { odm_meshing(); }`
+`    case "cmvs" { cmvs(); }`
 
-  `case "odm_texturing" { odm_texturing(); }`
+`    case "pmvs" { pmvs(); }`
 
-   `case "odm_georeferencing" { odm_georeferencing(); }`
+`    case "odm_meshing" { odm_meshing(); }`
 
-`66 | case "odm_orthophoto" { odm_orthophoto(); }`
+`   case "odm_texturing" { odm_texturing(); }`
 
-`67 | }`
+`    case "odm_georeferencing" { odm_georeferencing(); }`
+
+`    case "odm_orthophoto" { odm_orthophoto(); }`
+
+``
