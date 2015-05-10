@@ -14,8 +14,6 @@ class ODMOutput():
 
 class ODMParameterSet():
     
-
-
     def __init__(self, pathToInputParamFile):
 
 		--XML format?--
@@ -24,9 +22,9 @@ class ODMParameterSet():
 
 
 class OpenDroneMap():
-    # 
+    
     #  Object-Level Attribute Init
-    #
+    
     self.dictOutputs = {}
         # dict of {resample_resolution : objODMOutputs}
 
