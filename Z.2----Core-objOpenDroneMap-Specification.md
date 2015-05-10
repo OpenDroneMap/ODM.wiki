@@ -4,16 +4,31 @@ class ODMImage():
 
     return odmImage
 
+class ODMOutput():
+    
+    def __init__(self, resolution, objOpenDroneMap):
+        
+        #
+        if objOpenDroneMap.dict
+
+
 class ODMParameterSet():
+    
+
 
     def __init__(self, pathToInputParamFile):
 
 		--XML format?--
-
+    
     return objParameters    
 
 
 class OpenDroneMap():
+    # 
+    #  Object-Level Attribute Init
+    #
+    self.dictOutputs = {}
+        # dict of {resample_resolution : objODMOutputs}
 
     def __init__(self, objModel, pathParameterFile, pathImageFolder)
 		if(objModel):
