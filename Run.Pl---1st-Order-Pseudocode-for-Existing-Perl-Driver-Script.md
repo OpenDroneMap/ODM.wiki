@@ -83,17 +83,28 @@
 	
 55   |   chdir($jobOptions{jobDir});	
 	
-56   |   switch ($args{"--start-with"}) {	
+56   |   switch ($args{"--start-with"}) {
+	
 57   |   	case "resize" { resize(); }
+
 58   |   	case "getKeypoints" { getKeypoints(); }
+
 59   |   	case "match" { match(); }
+
 60   |   	case "bundler" { bundler(); }
+
 61   |   	case "cmvs" { cmvs(); }
+
 62   |   	case "pmvs" { pmvs(); }
+
 63   |   	case "odm_meshing" { odm_meshing(); }
+
 64   |   	case "odm_texturing" { odm_texturing(); }
+
 65   |   	case "odm_georeferencing" { odm_georeferencing(); }
+
 66   |   	case "odm_orthophoto" { odm_orthophoto(); }
+
 67   |   }	
 	
 68   |   print "\n";	
