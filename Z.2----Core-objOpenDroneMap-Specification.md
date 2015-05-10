@@ -3,9 +3,9 @@ class ODMImage():
     def __init__(self,path):
 
     return odmImage
+   
+     #  needs to go into objOpenDroneMap as methjod
 
-
-#needs to go into objOpenDroneMap as methjod
 class ODMOutput():
     
     def __init__(self, resolution, objOpenDroneMap):
