@@ -1,5 +1,5 @@
-`class ODMImage():
-    def __init__(self,path):`
+`class ODMImage():`
+`    def __init__(self,path):`
 
 `    return odmImage`
 
