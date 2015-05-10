@@ -1,16 +1,22 @@
 `class ODMImage():`
+
     `def __init__(self,path):`
+
     `return odmImage`
 
 `class ODMParameterSet():`
-    `def __init__(self, pathToInputParamFile):`
-      `~~~XML format?~~~`
 
+`    def __init__(self, pathToInputParamFile):`
+
+`    --XML format?--`
+
+`    return objParameters`    
 
 
 `class OpenDroneMap():`
-
+`    def __init__(self, objModel, objParameters, dictImages)
  `parseArgs();`
+
  `prepareObjects();`
 
  `chdir($jobOptions{jobDir});`
