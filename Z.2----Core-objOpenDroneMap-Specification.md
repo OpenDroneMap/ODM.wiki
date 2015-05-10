@@ -1,5 +1,8 @@
 `class ODMImage():`
-`    def __init__(self,path):`
+
+`
+***
+def __init__(self,path):`
 
 `    return odmImage`
 
@@ -16,32 +19,32 @@
 
 `    def __init__(self, objModel, objParameters, dictImages)`
 
-`    parseArgs();`
+`         parseArgs();`
 
-`    prepareObjects();`
+`         prepareObjects();`
 
-`    chdir($jobOptions{jobDir});`
+`     chdir($jobOptions{jobDir});`
 
-`    switch ($args{"--start-with"}) {`
+`     ($args{"--start-with"}) {`
 
-`    case "resize" { resize(); }`
+`     "resize" { resize(); }`
 
-`    case "getKeypoints" { getKeypoints(); }`
+`     "getKeypoints" { getKeypoints(); }`
 
-`    case "match" { match(); }`
+`     "match" { match(); }`
 
-`    case "bundler" { bundler(); }`
+`     "bundler" { bundler(); }`
 
-`    case "cmvs" { cmvs(); }`
+`     "cmvs" { cmvs(); }`
 
-`    case "pmvs" { pmvs(); }`
+`     "pmvs" { pmvs(); }`
 
-`    case "odm_meshing" { odm_meshing(); }`
+`     "odm_meshing" { odm_meshing(); }`
 
-`   case "odm_texturing" { odm_texturing(); }`
+`     "odm_texturing" { odm_texturing(); }`
 
-`    case "odm_georeferencing" { odm_georeferencing(); }`
+`     "odm_georeferencing" { odm_georeferencing(); }`
 
-`    case "odm_orthophoto" { odm_orthophoto(); }`
+`     "odm_orthophoto" { odm_orthophoto(); }`
 
 ``
