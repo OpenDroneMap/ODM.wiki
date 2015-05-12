@@ -25,7 +25,7 @@
            Attr:  pathFolder, resX, resY, boolChanged 
            Inst:  objOpenDroneMap, objParameters
            Methods:
-                  CheckForNewImages()
+                  RefreshOutput()
                   
 '''
      def __init__(self, resolution, objOpenDroneMap):
@@ -41,7 +41,7 @@
            Attr:  Command Line Flags from `run.pl'
            Inst:  objOpenDroneMap, objParameters
            Methods:
-                  CheckForNewImages()
+                  
                   
 '''
     
@@ -53,7 +53,15 @@
 
 
 ## class OpenDroneMap():
-    
+'''
+        Class for ODM Operations
+           
+           Attr:  objParameters
+           Inst:  pathToWorkingDir, objParameters
+           Methods:
+                  
+                  
+'''
     #  Object-Level Attribute Init
     
     self.dictOutputs = {}
