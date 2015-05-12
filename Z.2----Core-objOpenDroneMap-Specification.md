@@ -19,9 +19,15 @@
    
 
 ## class ODMOutput():
-
-     #  needs to go into objOpenDroneMap as methjod    
-    
+'''
+        Class for Outputs from ODM
+           
+           Attr:  pathFolder, resX, resY, boolChanged 
+           Inst:  objOpenDroneMap, objParameters
+           Methods:
+                  CheckForNewImages()
+                  
+'''
      def __init__(self, resolution, objOpenDroneMap):
         
         #
@@ -29,12 +35,21 @@
 
 
 ## class ODMParameterSet():
+'''
+        Class for ODM Parameters
+           
+           Attr:  Command Line Flags from `run.pl'
+           Inst:  objOpenDroneMap, objParameters
+           Methods:
+                  CheckForNewImages()
+                  
+'''
     
     def __init__(self, pathToInputParamFile):
 
 		--XML format?--
     
-    return objParameters    
+   #objParameters    
 
 
 ## class OpenDroneMap():
