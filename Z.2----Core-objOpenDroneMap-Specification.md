@@ -1,4 +1,8 @@
-class ODMImage():
+
+
+
+
+## class ODMImage():
 
     def __init__(self,path):
 
@@ -24,7 +28,7 @@ class ODMParameterSet():
     return objParameters    
 
 
-class OpenDroneMap():
+## class OpenDroneMap():
     
     #  Object-Level Attribute Init
     
