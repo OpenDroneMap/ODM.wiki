@@ -3,8 +3,17 @@
 
 
 ## class ODMImage():
+'''
+        Class for image objects
+           
+           Attr:  resX, resY, objExif? 
+           Inst:  (pathToImage)
+           Methods:
+                  Resize(inputSize)
+                  
+'''
 
-    def __init__(self,path):
+    def __init__(self,pathToImage):
 
     return odmImage
    
