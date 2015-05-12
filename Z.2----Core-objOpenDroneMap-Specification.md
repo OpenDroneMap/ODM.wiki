@@ -9,7 +9,7 @@
     return odmImage
    
 
-class ODMOutput():
+## class ODMOutput():
 
      #  needs to go into objOpenDroneMap as methjod    
     
@@ -19,7 +19,7 @@ class ODMOutput():
         if objOpenDroneMap.dict
 
 
-class ODMParameterSet():
+## class ODMParameterSet():
     
     def __init__(self, pathToInputParamFile):
 
