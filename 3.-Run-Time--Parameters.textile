@@ -12,6 +12,9 @@ See --end-with
 
 p..    *--end-with             Default Value "odm_orthophoto"*
 resize getKeypoints match bundler cmvs pmvs odm_meshing odm_texturing odm_georeferencing odm_orthophoto
+
+p..    *--use-opensfm          Default Value "False"*
+Set to True to use OpenSfM for feature extraction, matching and structure from motion (bundling). This will replace the following tasks during runtime: `getKeypoints`, `match`, and 'bundler`.
     
 p..    *--cmvs-maxImages       Default Value 100*
 	
