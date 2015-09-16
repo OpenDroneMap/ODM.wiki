@@ -3,61 +3,62 @@ There are the following run time parameters that can be used to adjust the resul
 
 +Todo- add a description of what each parameter does+
 
-p..    *--match-size           Default Value "200"*
+p..    *@--match-size@           Default Value "200"*
 
-p..    *--resize-to            Default Value "2400"*
-    
-p..    *--start-with           Default Value "resize"*
+p..    *@--resize-to@            Default Value "2400"*
+Set the maximum width or height of the photos, whichever is larger. This can be useful for speeding up large batches. There are currently issues running processes larger than 2400px. 
+
+p..    *@--start-with@           Default Value "resize"*
 See --end-with
 
-p..    *--end-with             Default Value "odm_orthophoto"*
+p..    *@--end-with@              Default Value "odm_orthophoto"*
 resize getKeypoints match bundler cmvs pmvs odm_meshing odm_texturing odm_georeferencing odm_orthophoto
 
-p..    *--use-opensfm          Default Value "False"*
+p..    *@--use-opensfm@          Default Value "False"*
 Set to True to use OpenSfM for feature extraction, matching and structure from motion (bundling). This will replace the following tasks during runtime: `getKeypoints`, `match`, and 'bundler`.
     
-p..    *--cmvs-maxImages       Default Value 100*
+p..    *@--cmvs-maxImages@       Default Value 100*
 	
-p..    *--matcher-ratio        Default Value  0.6*
+p..    *@--matcher-ratio@        Default Value  0.6*
 
-p..    *--matcher-threshold    Default Value  2.0*
+p..    *@--matcher-threshold@    Default Value  2.0*
     
-p..    *--pmvs-level           Default Value  1*
+p..    *@--pmvs-level@           Default Value  1*
 The software internally builds an image pyramid, and this parameter specifies the level in the image pyramid that is used for the computation. When level is 0, original (full) resolution images are used. When level is 1, images are halved (or 4 times less pixels). When level is 2, images are 4 times smaller (or 16 times less pixels). In general, level = 1 is suggested, because cameras typically do not have r,g,b censors for each pixel (bayer pattern). Note that increasing the value of level significantlly speeds-up the whole computation, while reconstructions become significantly sparse.
 
-p..    *--pmvs-csize           Default Value  2*
+p..    *@--pmvs-csize@           Default Value  2*
 csize (cell size) controls the density of reconstructions. The software tries to reconstruct at least one patch in every csize x csize pixel square region in all the target images specified by timages. Therefore, increasing the value of csize leads to sparaser reconstructions. Note that if a segmentation mask is specified for a target image, the software tries to reconstruct only foreground pixels in that image instead of the whole.
 
-p..    *--pmvs-threshold       Default Value  0.7*
+p..    *@--pmvs-threshold@       Default Value  0.7*
 A patch reconstruction is accepted as a success and kept, if its associcated photometric consistency measure is above this threshold. Normalized cross correlation is used as a photometric consistency measure, whose value ranges from -1 (bad) to 1 (good). The software repeats three iterations of the reconstruction pipeline, and this threshold is relaxed (decreased) by 0.05 at the end of each iteration. For example, if you specify threshold=0.7, the values of the threshold are 0.7, 0.65, and 0.6 for the three iterations of the pipeline, respectively.
 
-p..    *--pmvs-wsize           Default Value  7*
+p..    *@--pmvs-wsize@           Default Value  7*
 The software samples wsize x wsize pixel colors from each image to compute photometric consistency score. For example, when wsize=7, 7x7=49 pixel colors are sampled in each image. Increasing the value leads to more stable reconstructions, but the program becomes slower.
 
-p..    *--pmvs-minImageNum     Default Value  3*
+p..    *@--pmvs-minImageNum@     Default Value  3*
 Each 3D point must be visible in at least minImageNum images for being reconstructed. 3 is suggested in general. The software works fairly well with minImageNum=2, but you may get false 3D points where there are only weak texture information. On the other hand, if your images do not have good textures, you may want to increase this value to 4 or 5.
 
-p..    *--odm_meshing-maxVertexCount  Default Value  100000*
+p..    *@--odm_meshing-maxVertexCount@  Default Value  100000*
 
 
-p..    *--odm_meshing-octreeDepth     Default Value  9*  
+p..    *@--odm_meshing-octreeDepth@     Default Value  9*  
 The higher the value for the octree-depth is chosen the more detailed results you will get. This is because the deeper the marching cubes algorithm goes the finer gets the granularity of the voxelgrid. On the other hand with noisy data you keep vertices in the generated mesh that are outliners but the algorithm doesn’t detect them as such. So a low value (between 5 and 7) provides a smoothing but you will lose detail. The higher the depth-value the higher is the resulting amount of vertices of the generated mesh but with more noise.  
 
 
-p..    *--odm_meshing-samplesPerNode  Default Value  1*  
+p..    *@--odm_meshing-samplesPerNode@  Default Value  1*  
 Specifies the minimum number of sample points that should fall within an octree node as the octree construction is adapted to sampling density. For noise-free data: [1.0 to 5.0], noisy data: [15.0 to 20.0]  
 
 
-p..    *--odm_meshing-solverDivide    Default Value  9*  
+p..    *@--odm_meshing-solverDivide@    Default Value  9*  
 Specifies depth at which a block Gauss-Seidel solver is used to solve Laplacian equation.  
 
-    *--odm_texturing-textureResolution   Default Value  4096*
+    *@--odm_texturing-textureResolution@   Default Value  4096*
 
-    *--odm_texturing-textureWithSize     Default Value  3600*
+    *@--odm_texturing-textureWithSize@     Default Value  3600*
 
-    *--odm_georeferencing-gcpFile	Default Value "gcp_list.txt"*
+    *@--odm_georeferencing-gcpFile@	Default Value "gcp_list.txt"*
 
-    *--odm_georeferencing-useGcp	Default Value  "true"*
+    *@--odm_georeferencing-useGcp@	Default Value  "true"*
 The format of the GCP file is simple. The header line is a description of the coordinate system (nothing formal here). Subsequent lines are the X, Y & Z coordinate in your coordinate system, your associated pixel and line number in the image, and the image name itself:
 
 example
