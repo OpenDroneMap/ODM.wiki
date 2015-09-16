@@ -6,10 +6,10 @@ There are the following run time parameters that can be used to adjust the resul
 p..    *@--resize-to@            Default Value "2400"*
 Set the maximum width or height of the photos, whichever is larger. This can be useful for speeding up large batches. There are currently issues running processes larger than 2400px. 
 
-p..    *@--start-with | -s @           Default Value "resize"*
+p..    *@--start-with | -s@           Default Value "resize"*
 See --end-with
 
-p..    *@--end-with | -e @              Default Value "odm_orthophoto"*
+p..    *@--end-with | -e@              Default Value "odm_orthophoto"*
 resize getKeypoints match bundler cmvs pmvs odm_meshing odm_texturing odm_georeferencing odm_orthophoto
 
 p..    *@--use-opensfm@          Default Value "False" (Branch python-port only)*
