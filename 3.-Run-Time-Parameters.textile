@@ -112,7 +112,7 @@ There are the following run time parameters that can be used to adjust the resul
 ```
 
 _Note on using a GCP File:_
-The format of the GCP file is simple. The header line is a description of the coordinate system: either a UTM specification written as "WGS84 UTM<int><N|S>" or a coordinate system as described in: (http://www.gdal.org/classOGRSpatialReference.html#aec3c6a49533fe457ddc763d699ff8796). We recommend using EPSG:n codes. Subsequent lines are the X, Y & Z coordinate in your coordinate system, your associated pixel and line number in the image, and the image name itself:
+The format of the GCP file is simple. The header line is a description of the coordinate system: either a UTM specification written as "WGS84 UTM<int><N|S>" or a coordinate system as described in: "Link":http://www.gdal.org/classOGRSpatialReference.html#aec3c6a49533fe457ddc763d699ff8796 . We recommend using EPSG:n codes. Subsequent lines are the X, Y & Z coordinate in your coordinate system, your associated pixel and line number in the image, and the image name itself:
 
 _example_
 WGS84 UTM 17N
