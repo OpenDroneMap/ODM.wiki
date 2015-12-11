@@ -31,7 +31,7 @@ There are the following run time parameters that can be used to adjust the resul
   --min-num-features <integer>
                         Minimum number of features to extract per image. More
                         features leads to better results but slower execution.
-                        Default: 4000
+                        Default: 6000
   --matcher-threshold <percent>
                         Ignore matched keypoints if the two images share less
                         than <float> percent of keypoints. Default: 2.0
