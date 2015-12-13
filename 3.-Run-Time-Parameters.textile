@@ -111,15 +111,6 @@ There are the following run time parameters that can be used to adjust the resul
 
 ```
 
-_Note on using a GCP File:_
-The format of the GCP file is simple. The header line is a description of the coordinate system: either a UTM specification written as "WGS84 UTM<int><N|S>" or a coordinate system as described in: "Link":http://www.gdal.org/classOGRSpatialReference.html#aec3c6a49533fe457ddc763d699ff8796 . We recommend using EPSG:n codes. Subsequent lines are the X, Y & Z coordinate in your coordinate system, your associated pixel and line number in the image, and the image name itself:
-
-_example_
-WGS84 UTM 17N
-306285.997948 4545379.373772 218.375076 755 1159 IMG_0541.jpg
-306086.87645 4545305.068275 220.971863 1874 1508 IMG_0548.jpg
-306286.079002 4545211.102966 222.374451 1650 2381 IMG_0605.jpg
-"Link":https://smathermather.wordpress.com/2015/02/04/opendronemap-orthophotos-and-gcps/
 
 Use the parameters in the following way
 
