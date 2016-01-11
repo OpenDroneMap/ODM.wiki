@@ -1,4 +1,4 @@
-## Short Term Improvements
+## Short Term Improvements:
 
 ### Merge existing and proposed changes into the [cmake fork](https://github.com/edgarriba/OpenDroneMap/tree/cmake)
 * add any OO improvements from other work
