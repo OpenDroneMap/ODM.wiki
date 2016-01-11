@@ -15,7 +15,7 @@
 * optimize slow code
 
 ## Push cmake fork to gh-pages
-* test changes
+* implement testing protocol
 * update licenses
 * release odm v0.1
 
