@@ -23,7 +23,7 @@
 * Add image blending and exposure adjustments
 * Improve image stitching
 
-### Video/SLAM reconstruction (research)
+### Video/SLAM reconstruction (contracted)
 * ORB vs. LSD SLAM approaches
 
 ## Long Term Improvements:
