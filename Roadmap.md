@@ -14,7 +14,7 @@
 * other clerical changes (README, etc)
 * optimize slow code
 
-## Push cmake fork to gh-pages
+### Push cmake fork to gh-pages
 * implement testing protocol
 * update licenses
 * release odm v0.1
