@@ -13,6 +13,7 @@
 * improve logging and messages
 * other clerical changes (README, etc)
 * optimize slow code (i.e. PMVS)
+* Implement testing framework. See https://github.com/dakotabenjamin/OpenDroneMap/tree/nose_tests
 
 ### Push cmake fork to gh-pages
 * implement testing protocol
