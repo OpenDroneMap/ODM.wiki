@@ -43,6 +43,7 @@
 
 * Development of Python API
 * Development of web front end(s)
+* Integration with [OpenAerialMap](https://openaerialmap.org/)
 
 ## Current vs. possible future pipeline
 
