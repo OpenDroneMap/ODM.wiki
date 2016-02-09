@@ -12,7 +12,7 @@
 * optimize prepare_objects
 * improve logging and messages
 * other clerical changes (README, etc)
-* optimize slow code
+* optimize slow code (i.e. PMVS)
 
 ### Push cmake fork to gh-pages
 * implement testing protocol
