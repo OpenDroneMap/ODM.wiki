@@ -43,3 +43,33 @@
 
 * Development of Python API
 * Development of web front end(s)
+
+## Current vs. possible future pipeline
+
+### Current
+
+* Resize
+* OpenSfM
+ * Match
+ * Reconstruction
+ * Bundle
+* Dense Reconstruction
+ * Currently CMVS/PMVS
+* Mesh
+* Texturing
+ * Custom
+* Orthophoto
+
+![The Future](https://images.duckduckgo.com/iu/?u=http%3A%2F%2Fs2.quickmeme.com%2Fimg%2F17%2F17a6c58ef080ad3d09154ec2fe52eba6af6d30114301b73c8c17df3d454313b0.jpg&f=1)
+
+* Resize
+* OpenSfM
+ * Match
+ * Reconstruction
+ * Bundle
+* Dense Reconstruction
+ * DensifyPointCloud.cpp from OpenMVS
+* Mesh
+* Texturing
+ * MVS-Texturing
+* Orthophoto
