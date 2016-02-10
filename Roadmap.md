@@ -1,7 +1,7 @@
 ## Short list of projects for Feb 23-26 Code Sprint
 * Prep @edgarriba's cmake fork into main branch
-* Improve georeferencing / coordinate system throughout entire timeline
-* 
+* Improve georeferencing / coordinate system throughout entire pipeline
+    * Needs to be an integrated part of the the pipeline, not a single process at the end
 
 ## Short Term Improvements:
 
