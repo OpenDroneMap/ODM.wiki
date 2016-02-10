@@ -8,7 +8,7 @@
 ### Merge existing and proposed changes into the [cmake fork](https://github.com/edgarriba/OpenDroneMap/tree/cmake)
 * add any OO improvements from other work
 * update argparse arguments
-* add pythonized ccd_defs_check.py
+* Orthophoto .tif generation
 * update Dockerfile
 * fix GCP reading order
 * add GDAL specifications for GCP lists
