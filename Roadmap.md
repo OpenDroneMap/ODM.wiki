@@ -1,3 +1,8 @@
+## Short list of projects for Feb 23-26 Code Sprint
+* Prep @edgarriba's cmake fork into main branch
+* Improve georeferencing / coordinate system throughout entire timeline
+* 
+
 ## Short Term Improvements:
 
 ### Merge existing and proposed changes into the [cmake fork](https://github.com/edgarriba/OpenDroneMap/tree/cmake)
@@ -11,6 +16,7 @@
 * use mkdir_p() everywhere
 * optimize prepare_objects
 * improve logging and messages
+* remove depreciated code (ccd_defs, etc)
 * other clerical changes (README, etc)
 * optimize slow code (i.e. PMVS)
 * Implement testing framework. See https://github.com/dakotabenjamin/OpenDroneMap/tree/nose_tests
