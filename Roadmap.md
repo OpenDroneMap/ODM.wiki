@@ -2,6 +2,7 @@
 * Prep @edgarriba's cmake fork into main branch
 * Improve georeferencing / coordinate system throughout entire pipeline
     * Needs to be an integrated part of the the pipeline, not a single process at the end
+* create benchmarking
 
 ## Short Term Improvements:
 
