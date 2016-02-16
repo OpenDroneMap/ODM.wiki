@@ -34,6 +34,9 @@
 ### Video/SLAM reconstruction (contracted)
 * ORB vs. LSD SLAM approaches
 
+### Produce a benchmarking file
+* See [this issue](https://github.com/OpenDroneMap/OpenDroneMap/issues/246)
+
 ## Long Term Improvements:
 
 ### Processing pipeline improvements:
