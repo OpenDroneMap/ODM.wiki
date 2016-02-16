@@ -43,6 +43,7 @@
 
 * Semi-global matching for denser point clouds
 * Replacement of lastools with PDAL
+* Add optional pre-calibration tool, maybe with editable library of lens parameters derived from checkerboard calibration process
 
 ### Processing pipeline augmentation:
 
@@ -85,3 +86,4 @@
 * Texturing
  * MVS-Texturing
 * Orthophoto
+* 
