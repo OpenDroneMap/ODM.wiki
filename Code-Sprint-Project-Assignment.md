@@ -4,10 +4,10 @@ Here you can post what you are working on so that there's no overlap of work. Si
 |---------|----------|------------|
 | Testing Framework | @dakotabenjamin | 
 | update argparse arguments | @dakotabenjamin | 07a6270 |
-| <Project> | <Name> |
-| <Project> | <Name> |
-| <Project> | <Name> |
-| <Project> | <Name> |
-| <Project> | <Name> |
-| <Project> | <Name> |
-| <Project> | <Name> |
+| Orthophoto .tif generation | @dakotabenjamin |  |
+| <Project> | <Name> |  |
+| <Project> | <Name> |  |
+| <Project> | <Name> |  |
+| <Project> | <Name> |  |
+| <Project> | <Name> |  |
+| <Project> | <Name> |  |
