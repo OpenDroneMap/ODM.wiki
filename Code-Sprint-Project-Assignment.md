@@ -5,7 +5,7 @@ Here you can post what you are working on so that there's no overlap of work. Si
 | Testing Framework | @dakotabenjamin |  |
 | update argparse arguments | @dakotabenjamin | 07a6270 |
 | Orthophoto .tif generation | @dakotabenjamin | 7a58752 |
-| <Project> | <Name> |  |
+| Add Benchmarking | @dakotabenjamin |  |
 | <Project> | <Name> |  |
 | <Project> | <Name> |  |
 | <Project> | <Name> |  |
