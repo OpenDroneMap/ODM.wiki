@@ -1,3 +1,8 @@
+Hints for the installation can be found at:
+https://github.com/OpenDroneMap/OpenDroneMap/wiki/1.-Installation
+
+
+
 I want to try help everyone get familiar with the code in the edgarriba's port. I'll try my best to explain it here
 
 ### Project Structure
