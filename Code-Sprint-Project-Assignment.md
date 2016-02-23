@@ -6,7 +6,7 @@ Here you can post what you are working on so that there's no overlap of work. Si
 | update argparse arguments | @dakotabenjamin | 07a6270 |
 | Orthophoto .tif generation | @dakotabenjamin | 7a58752 |
 | Add Benchmarking | @dakotabenjamin |  |
-| <Project> | <Name> |  |
+| PDAL integration | @smathermather |  |
 | <Project> | <Name> |  |
 | <Project> | <Name> |  |
 | <Project> | <Name> |  |
