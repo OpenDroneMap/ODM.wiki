@@ -37,6 +37,9 @@
 ### Produce a benchmarking file
 * See [this issue](https://github.com/OpenDroneMap/OpenDroneMap/issues/246)
 
+### Update dependencies
+* pyexiv2 is depreciated in favor of gexiv2
+
 ## Long Term Improvements:
 
 ### Processing pipeline improvements:
