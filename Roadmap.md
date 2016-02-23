@@ -47,6 +47,7 @@
 * Semi-global matching for denser point clouds
 * Replacement of lastools with PDAL
 * Add optional pre-calibration tool, maybe with editable library of lens parameters derived from checkerboard calibration process
+The lensfun database with lensfunpy (https://github.com/neothemachine/lensfunpy) could be the way to go.
 
 ### Processing pipeline augmentation:
 
