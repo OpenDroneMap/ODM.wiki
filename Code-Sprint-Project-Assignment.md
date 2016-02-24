@@ -8,6 +8,6 @@ Here you can post what you are working on so that there's no overlap of work. Si
 | Add Benchmarking | @dakotabenjamin |  |
 | PDAL install | @smathermather | [pdal install branch](https://github.com/smathermather/OpenDroneMap/tree/ccbddd80dac0601d63ab0cb6c01ce61006689862) |
 | PDAL integration into convert_to_las object | @smathermather |  |
-| <Project> | <Name> |  |
+| Integrate lensfunpy? | tentatively @smathermather |  |
 | <Project> | <Name> |  |
 | <Project> | <Name> |  |
