@@ -22,7 +22,7 @@
 * rerun_all functionality
 * remove depreciated code (ccd_defs, etc)
 * other clerical changes (README, etc)
-* optimize slow code (i.e. PMVS)
+* optimize slow code (i.e. ~~PMVS~~)
 * Implement testing framework. See https://github.com/dakotabenjamin/OpenDroneMap/tree/nose_tests
 
 ### Push cmake fork to gh-pages
