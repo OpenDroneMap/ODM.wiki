@@ -8,6 +8,7 @@
 
 ### Merge existing and proposed changes into the [cmake fork](https://github.com/edgarriba/OpenDroneMap/tree/cmake)
 * add any OO improvements from other work
+* remove junk code
 * ~~update argparse arguments~~
 * ~~Orthophoto .tif generation~~
 * update Dockerfile
