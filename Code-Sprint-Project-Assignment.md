@@ -9,5 +9,5 @@ Here you can post what you are working on so that there's no overlap of work. Si
 | PDAL install | @smathermather | [pdal install branch](https://github.com/smathermather/OpenDroneMap/tree/ccbddd80dac0601d63ab0cb6c01ce61006689862) |
 | PDAL integration into convert_to_las object | @smathermather |  |
 | Integrate lensfunpy? | tentatively @smathermather |  |
-| rerun functionality| @dakotabenjamin |  |
-| <Project> | <Name> | #259 |
+| rerun functionality| @dakotabenjamin | #259 |
+| <Project> | <Name> |  |
