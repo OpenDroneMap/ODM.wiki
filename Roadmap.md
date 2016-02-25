@@ -19,7 +19,7 @@
 * ~~optimize prepare_objects~~ (Doesn't exist)
 * improve logging and messages
     * Add benchmarking and generate a log file
-* rerun_all functionality
+* ~~rerun_all functionality~~
 * remove depreciated code (ccd_defs, etc)
 * other clerical changes (README, etc)
 * optimize slow code (i.e. ~~PMVS~~)
@@ -39,6 +39,7 @@
 
 ### Produce a benchmarking file
 * See [this issue](https://github.com/OpenDroneMap/OpenDroneMap/issues/246)
+* [Pull Request](https://github.com/OpenDroneMap/OpenDroneMap/pull/258)
 
 ### Update dependencies
 * pyexiv2 is depreciated in favor of gexiv2
