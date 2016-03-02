@@ -8,17 +8,17 @@
 
 ### Merge existing and proposed changes into the [cmake fork](https://github.com/edgarriba/OpenDroneMap/tree/cmake)
 * add any OO improvements from other work
-* remove junk code
+* ~~remove junk code~~
 * ~~update argparse arguments~~
 * ~~Orthophoto .tif generation~~
 * update Dockerfile
 * ~~fix GCP reading order~~
 * add GDAL specifications for GCP lists
-* add XYZ point cloud output
+* ~~add XYZ point cloud output~~
 * ~~use mkdir_p() everywhere~~
 * ~~optimize prepare_objects~~ (Doesn't exist)
-* improve logging and messages
-    * Add benchmarking and generate a log file
+* ~~improve logging and messages~~
+    * ~~Add benchmarking and generate a log file~~
 * ~~rerun_all functionality~~
 * remove depreciated code (ccd_defs, etc)
 * other clerical changes (README, etc)
@@ -37,7 +37,7 @@
 ### Video/SLAM reconstruction (contracted)
 * ORB vs. LSD SLAM approaches
 
-### Produce a benchmarking file
+### ~~Produce a benchmarking file~~
 * See [this issue](https://github.com/OpenDroneMap/OpenDroneMap/issues/246)
 * [Pull Request](https://github.com/OpenDroneMap/OpenDroneMap/pull/258)
 
@@ -49,7 +49,7 @@
 ### Processing pipeline improvements:
 
 * Semi-global matching for denser point clouds
-* Replacement of lastools with PDAL
+* ~~Replacement of lastools with PDAL~~
 * Add optional pre-calibration tool, maybe with editable library of lens parameters derived from checkerboard calibration process
     * The lensfun database with lensfunpy (https://github.com/neothemachine/lensfunpy) could be the way to go.
 
