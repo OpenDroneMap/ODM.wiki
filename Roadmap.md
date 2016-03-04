@@ -13,15 +13,15 @@
 * ~~Orthophoto .tif generation~~
 * update Dockerfile
 * ~~fix GCP reading order~~
-* add GDAL specifications for GCP lists
+* ~~add GDAL specifications for GCP lists~~
 * ~~add XYZ point cloud output~~
 * ~~use mkdir_p() everywhere~~
 * ~~optimize prepare_objects~~ (Doesn't exist)
 * ~~improve logging and messages~~
     * ~~Add benchmarking and generate a log file~~
 * ~~rerun_all functionality~~
-* remove depreciated code (ccd_defs, etc)
-* other clerical changes (README, etc)
+* ~~remove depreciated code (ccd_defs, etc)~~
+* ~~other clerical changes (README, etc)~~
 * optimize slow code (i.e. ~~PMVS~~)
 * Implement testing framework. See https://github.com/dakotabenjamin/OpenDroneMap/tree/nose_tests
 
