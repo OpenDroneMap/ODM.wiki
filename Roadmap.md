@@ -48,7 +48,7 @@
 
 ### Processing pipeline improvements:
 
-* Semi-global matching for denser point clouds
+* Semi-global matching for denser point clouds (http://cdcseacave.github.io/openMVS/ ?)
 * ~~Replacement of lastools with PDAL~~
 * Add optional pre-calibration tool, maybe with editable library of lens parameters derived from checkerboard calibration process
     * The lensfun database with lensfunpy (https://github.com/neothemachine/lensfunpy) could be the way to go.
