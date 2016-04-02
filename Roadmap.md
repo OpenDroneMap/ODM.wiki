@@ -31,8 +31,8 @@
 * release odm v0.1
 
 ### Texturing/blending (contracted)
-* Add image blending and exposure adjustments
-* Improve image stitching
+* ~~Add image blending and exposure adjustments~~
+* ~~Improve image stitching~~
 
 ### Video/SLAM reconstruction (contracted)
 * ORB vs. LSD SLAM approaches
