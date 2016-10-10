@@ -96,3 +96,108 @@
 * Orthophoto
 
 # Messy additions from SOTM 2016
+# Feature Requests:
+
+## Core
+* Point clouds
+  * Semi-global Matching
+    * https://github.com/mapillary/OpenSfM/tree/dense
+    * Status:
+      * Due October 1st
+  * Point cloud classification
+    * Progressive morphological filter via PDAL
+      * http://www.pdal.io/stages/filters.ground.html
+      * Status:
+        * No current work, but simple addition of PDAL functionality. Need build process which allows for necessary dependencies
+      * Advantage: Allows for classification of ground point cloud for partitioning of mesh creation / quality, hydrological applications, etc.
+      * Classifications based on machine learning of input raw images
+* Mesh
+  * Change meshing from Poisson to alternate mesh (not water tight?)
+  * Use different mesh approaches based on classification of data
+  * Identification of flat surfaces
+    * e.g. http://blog.spotscale.com/2016/03/29/make-it-flat/
+  * 3D / 2D Breaklines
+    * Specialized interface or iD
+    * OSM or custom
+    * Possibly integrate with OSM workflow and iterate orthos
+    * Alternatively digitize directly on raw images
+
+* GPS positioning input alternatives
+* Atmospheric correction
+
+## Texturing
+* Add vignetting correction to toolchain
+* BRDF?
+* Fix interpolation gradients (CIR use case)
+
+## Output
+* Crop tiff output to high probability good data (convex or concave hull) by default (flag to output all)
+
+## Optical distortion
+* Correct for known cameras
+  * Fixes for wide angle
+  * Optimization of processing when using corrected imagery
+
+## API
+
+
+
+## Web
+
+
+
+## Integration
+
+
+## Error calculation / reporting
+## Logs
+* Progress Status
+  * Markers in log for process  for rubber sheeting to state
+  * Image Matching refinement of progress
+## Optimization
+* Parallelization of
+  * resize
+  * focal length
+* GPU
+* Incremental SfM
+* Clusterability
+  * Possibilities:
+    * Shared file system + celery workers
+    * Smarter approach using data localization
+    * PySpark
+      * Working in terms of data frames
+      * Lambda expressions that can be sent out to separate machines
+      * Process steps need to be more granular
+    * Serializable intermediate representation
+
+* Find automated rubber sheeting solution for rubber sheeting to other datasets
+
+## Future:
+### Use Cases
+* Manned aircraft app
+* iPhone processing
+* Single tiled aerial of OAM outputs
+* Fly around house and create model
+* Streetview
+
+# POSM / OAM-PacDID / ODM
+* How much of the OAM tiling has been solved by POSM (Cristiano)?
+  * Internal tiling with VRTs in original projection with pyramids
+  * Seth advocates running OAM on lambda and paying usage
+  * Need to retile and pyramid the existing imagery
+  * Re organize to allow for mosaic
+  * If don't want mosaic, recreate function for retiling and render
+* PacDID needs
+  * WMTS (ArcGIS/QGIS)
+  * AOI
+    * Coordination of data collection
+    * Coordination of existing data (index current imagery)
+    * Need for Flight planning info
+
+  * Next phase -- how can it help projects (Nate)
+* What is POSM / ODM integation stuff
+  * Question of nodeODM / WebODM
+
+* OAM Opportunities
+  * Make easy to deploy
+  * Documentation
