@@ -94,4 +94,5 @@
 * Texturing
  * MVS-Texturing
 * Orthophoto
-* 
+
+# Messy additions from SOTM 2016
