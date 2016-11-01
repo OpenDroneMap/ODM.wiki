@@ -1,6 +1,7 @@
 * Improve georeferencing / coordinate system throughout entire pipeline
     * Needs to be an integrated part of the the pipeline, not a single process at the end
-    * Feature branch: ****
+    * **Feature branch:**
+        * 
 * create benchmarking
 
 ### Merge existing and proposed changes into the [cmake fork](https://github.com/edgarriba/OpenDroneMap/tree/cmake)
