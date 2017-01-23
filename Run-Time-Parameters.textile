@@ -1,61 +1,66 @@
 There are the following run time parameters that can be used to adjust the results.
 ```
-usage: run.py [-h] [--project-path <string>] [--resize-to <integer>]
-              [--start-with <string>] [--end-with <string>]
+usage: run.py [-h] [--images <string>] [--project-path <string>]
+              [--resize-to <integer>] [--start-with <string>]
+              [--end-with <string>]
               [--rerun <string> | --rerun-all | --rerun-from <string>]
+              [--video <string>] [--slam-config <string>]
               [--force-focal <positive float>] [--force-ccd <positive float>]
               [--min-num-features <integer>] [--matcher-threshold <percent>]
               [--matcher-ratio <float>] [--matcher-neighbors <integer>]
-              [--matcher-distance <integer>] [--use-opensfm-pointcloud]
-              [--cmvs-maxImages <integer>] [--pmvs-level <positive integer>]
+              [--matcher-distance <integer>]
+              [--opensfm-processes <positive integer>]
+              [--use-opensfm-pointcloud] [--cmvs-maxImages <integer>]
+              [--pmvs-level <positive integer>]
               [--pmvs-csize < positive integer>]
               [--pmvs-threshold <float: -1.0 <= x <= 1.0>]
               [--pmvs-wsize <positive integer>]
-              [--pmvs-minImageNum <positive integer>]
+              [--pmvs-min-images <positive integer>]
               [--pmvs-num-cores <positive integer>]
-              [--odm_meshing-maxVertexCount <positive integer>]
-              [--odm_meshing-octreeDepth <positive integer>]
-              [--odm_meshing-samplesPerNode <float >= 1.0>]
-              [--odm_meshing-solverDivide <positive integer>]
-              [--mvs_texturing-dataTerm <string>]
-              [--mvs_texturing-outlierRemovalType <string>]
-              [--mvs_texturing-skipGeometricVisibilityTest]
-              [--mvs_texturing-skipGlobalSeamLeveling]
-              [--mvs_texturing-skipLocalSeamLeveling]
-              [--mvs_texturing-skipHoleFilling]
-              [--mvs_texturing-keepUnseenFaces]
-              [--odm_texturing-textureResolution <positive integer>]
-              [--odm_texturing-textureWithSize <positive integer>]
-              [--odm_georeferencing-gcpFile <path string>]
-              [--odm_georeferencing-useGcp]
-              [--odm_orthophoto-resolution <float > 0.0>] [--zip-results]
-              [--time]
+              [--mesh-size <positive integer>]
+              [--mesh-octree-depth <positive integer>]
+              [--mesh-samples <float >= 1.0>]
+              [--mesh-solver-divide <positive integer>]
+              [--texturing-data-term <string>]
+              [--texturing-outlier-removal-type <string>]
+              [--texturing-skip-visibility-test]
+              [--texturing-skip-global-seam-leveling]
+              [--texturing-skip-local-seam-leveling]
+              [--texturing-skip-hole-filling] [--texturing-keep-unseen-faces]
+              [--gcp <path string>] [--use-exif]
+              [--orthophoto-resolution <float > 0.0>] [--zip-results]
+              [--verbose] [--time]
 
 OpenDroneMap
 
 optional arguments:
   -h, --help            show this help message and exit
+  --images <string>, -i <string>
+                        Path to input images
   --project-path <string>
                         Path to the project to process
   --resize-to <integer>
                         resizes images by the largest side
   --start-with <string>, -s <string>
-                        Can be one of: resize | opensfm | cmvs | pmvs |
+                        Can be one of: resize | opensfm | slam | cmvs | pmvs |
                         odm_meshing | mvs_texturing | odm_georeferencing |
                         odm_orthophoto
   --end-with <string>, -e <string>
-                        Can be one of:resize | opensfm | cmvs | pmvs |
+                        Can be one of:resize | opensfm | slam | cmvs | pmvs |
                         odm_meshing | mvs_texturing | odm_georeferencing |
                         odm_orthophoto
   --rerun <string>, -r <string>
-                        Can be one of:resize | opensfm | cmvs | pmvs |
+                        Can be one of:resize | opensfm | slam | cmvs | pmvs |
                         odm_meshing | mvs_texturing | odm_georeferencing |
                         odm_orthophoto
   --rerun-all           force rerun of all tasks
   --rerun-from <string>
-                        Can be one of:resize | opensfm | cmvs | pmvs |
+                        Can be one of:resize | opensfm | slam | cmvs | pmvs |
                         odm_meshing | mvs_texturing | odm_georeferencing |
                         odm_orthophoto
+  --video <string>      Path to the video file to process
+  --slam-config <string>
+                        Path to config file for orb-slam
   --force-focal <positive float>
                         Override the focal length information for the images
   --force-ccd <positive float>
@@ -81,6 +86,9 @@ optional arguments:
                         Distance threshold in meters to find pre-matching
                         images based on GPS exif data. Set to 0 to skip pre-
                         matching. Default: 0
+  --opensfm-processes <positive integer>
+                        The maximum number of processes to use in dense
+                        reconstruction. Default: 9
   --use-opensfm-pointcloud
                         Use OpenSfM to compute the point cloud instead of PMVS
   --cmvs-maxImages <integer>
@@ -104,62 +112,57 @@ optional arguments:
                         in each image. Increasing the value leads to more
                         stable reconstructions, but the program becomes
                         slower. Default: 7
-  --pmvs-minImageNum <positive integer>
+  --pmvs-min-images <positive integer>
                         Each 3D point must be visible in at least minImageNum
                         images for being reconstructed. 3 is suggested in
                         general. Default: 3
   --pmvs-num-cores <positive integer>
                         The maximum number of cores to use in dense
-                        reconstruction. Default: 16
-  --odm_meshing-maxVertexCount <positive integer>
+                        reconstruction. Default: 9
+  --mesh-size <positive integer>
                         The maximum vertex count of the output mesh Default:
                         100000
-  --odm_meshing-octreeDepth <positive integer>
+  --mesh-octree-depth <positive integer>
                         Oct-tree depth used in the mesh reconstruction,
                         increase to get more vertices, recommended values are
                         8-12. Default: 9
-  --odm_meshing-samplesPerNode <float >= 1.0>
+  --mesh-samples <float >= 1.0>
                         Number of points per octree node, recommended and
                         default value: 1.0
-  --odm_meshing-solverDivide <positive integer>
+  --mesh-solver-divide <positive integer>
                         Oct-tree depth at which the Laplacian equation is
                         solved in the surface reconstruction step. Increasing
                         this value increases computation times slightly but
                         helps reduce memory usage. Default: 9
-  --mvs_texturing-dataTerm <string>
+  --texturing-data-term <string>
                         Data term: [area, gmi]. Default: gmi
-  --mvs_texturing-outlierRemovalType <string>
+  --texturing-outlier-removal-type <string>
                         Type of photometric outlier removal method: [none,
                         gauss_damping, gauss_clamping]. Default: none
-  --mvs_texturing-skipGeometricVisibilityTest
+  --texturing-skip-visibility-test
                         Skip geometric visibility test. Default: False
-  --mvs_texturing-skipGlobalSeamLeveling
-                        Skip geometric visibility test. Default: False
-  --mvs_texturing-skipLocalSeamLeveling
+  --texturing-skip-global-seam-leveling
+                        Skip global seam leveling. Useful for IR data.Default:
+                        False
+  --texturing-skip-local-seam-leveling
                         Skip local seam blending. Default: False
-  --mvs_texturing-skipHoleFilling
+  --texturing-skip-hole-filling
                         Skip filling of holes in the mesh. Default: False
-  --mvs_texturing-keepUnseenFaces
+  --texturing-keep-unseen-faces
                         Keep faces in the mesh that are not seen in any
                         camera. Default: False
-  --odm_texturing-textureResolution <positive integer>
-                        The resolution of the output textures. Must be greater
-                        than textureWithSize. Default: 4096
-  --odm_texturing-textureWithSize <positive integer>
-                        The resolution to rescale the images performing the
-                        texturing. Default: 3600
-  --odm_georeferencing-gcpFile <path string>
-                        path to the file containing the ground control points
-                        used for georeferencing. Default: gcp_list.txt. The
-                        file needs to be on the following line format: easting
-                        northing height pixelrow pixelcol imagename
-  --odm_georeferencing-useGcp
-                        Enabling GCPs from the file above. The GCP file is not
-                        used by default.
-  --odm_orthophoto-resolution <float > 0.0>
+  --gcp <path string>   path to the file containing the ground control points
+                        used for georeferencing. Default: None. The file needs
+                        to be on the following line format: easting northing
+                        height pixelrow pixelcol imagename
+  --use-exif            Use this tag if you have a gcp_list.txt but want to
+                        use the exif geotags instead
+  --orthophoto-resolution <float > 0.0>
                         Orthophoto ground resolution in pixels/meterDefault:
                         20.0
   --zip-results         compress the results using gunzip
+  --verbose, -v         Print additional messages to the console Default:
+                        False
   --time                Generates a benchmark file with runtime info Default:
                         False
 
