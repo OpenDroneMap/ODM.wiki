@@ -4,8 +4,8 @@
 	* Feature branch: 
 * Improve Object Oriented Codebase
 * Implement Testing Framework. 
-* Video/SLAM reconstruction
-	* PR #317
+* ~~Video/SLAM reconstruction~~
+	* ~~PR #317~~
 * Update Dependencies
     * pyexiv2 vs. gexiv2
 	* vtk6 (Ubuntu 16.10)
@@ -80,6 +80,7 @@
 
 
 # Ideas
+* NDVI
 * Atmospheric correction  
 * Automatic GCP Extraction 
 * Manned aircraft app 
