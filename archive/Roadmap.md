@@ -15,6 +15,7 @@
     * Optimization of processing when using corrected imagery 
 * GCP positioning input alternatives
     * Web Interface for creating GCP 
+* Add TIFF / Multispec support
 
 # Medium Term Improvements
 * Point cloud partitioning / classification 
