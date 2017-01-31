@@ -120,7 +120,7 @@ optional arguments:
                         The maximum number of cores to use in dense
                         reconstruction. Default: 9
   --mesh-size <positive integer>
-                        The maximum vertex count of the output mesh Default:
+                        The maximum vertex count of the output mesh. Set to 0 for no decimation. Default:
                         100000
   --mesh-octree-depth <positive integer>
                         Oct-tree depth used in the mesh reconstruction,
