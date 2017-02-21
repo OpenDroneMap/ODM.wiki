@@ -1,4 +1,5 @@
 # Short Term
+* Expose GDAL creation options to command line
 * Improve georeferencing / coordinate system throughout entire pipeline 
     * Needs to be an integrated part of the the pipeline, not a single process at the end 
 	* Feature branch: 
