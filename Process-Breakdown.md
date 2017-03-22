@@ -1,4 +1,4 @@
-pictures and more descriptions to come. Stay tuned! Note that this is simply an intermediary document while we work on a real documentation format. See/contribute to #516 for documentation progress. 
+pictures and more descriptions to come. Stay tuned! Note that this is simply an intermediary document while we work on a real documentation format. See/contribute to [#516](https://github.com/OpenDroneMap/OpenDroneMap/issues/516) for documentation progress. 
 
 # Resize
 coming soon... 
