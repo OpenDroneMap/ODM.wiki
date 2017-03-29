@@ -1,5 +1,9 @@
 # Short Term
-* Expose GDAL creation options to command line
+* Expose GDAL creation options to command line:
+  * ~~compression~~
+  * ~~tiling~~
+  * target srs
+  * bigtiff
 * Improve georeferencing / coordinate system throughout entire pipeline 
     * Needs to be an integrated part of the the pipeline, not a single process at the end 
 	* Feature branch: 
@@ -66,7 +70,7 @@
   * Markers in log for process  for rubber sheeting to state 
   * Image Matching refinement of progress 
 * Optimization
-	* GPU 
+    * GPU 
     * Incremental SfM 
     * Clusterability 
       * Possibilities: 
