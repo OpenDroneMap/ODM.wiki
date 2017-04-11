@@ -13,7 +13,7 @@ Git Clone the repository
 ```
 git clone  https://github.com/OpenDroneMap/OpenDroneMap.git
 cd OpenDroneMap
-bash configure.sh
+bash configure.sh install
 mkdir build && cd build && cmake .. && make && cd ..
 ```
 
@@ -26,3 +26,5 @@ export PYTHONPATH=$PYTHONPATH:/your/path/OpenDroneMap/SuperBuild/install/lib/pyt
 export PYTHONPATH=$PYTHONPATH:/your/path/OpenDroneMap/SuperBuild/src/opensfm
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/your/path/OpenDroneMap/SuperBuild/install/lib
 ```
+
+You will need to log out and back in again for the variables to set. 
