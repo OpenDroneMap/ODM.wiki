@@ -1,44 +1,18 @@
 There are the following run time parameters that can be used to adjust the results.
 ```
-usage: run.py [-h] [--images <string>] [--project-path <string>]
-              [--resize-to <integer>] [--start-with <string>]
-              [--end-with <string>]
-              [--rerun <string> | --rerun-all | --rerun-from <string>]
-              [--video <string>] [--slam-config <string>]
-              [--force-focal <positive float>] [--force-ccd <positive float>]
-              [--min-num-features <integer>] [--matcher-threshold <percent>]
-              [--matcher-ratio <float>] [--matcher-neighbors <integer>]
-              [--matcher-distance <integer>]
-              [--opensfm-processes <positive integer>]
-              [--use-opensfm-pointcloud] [--cmvs-maxImages <integer>]
-              [--pmvs-level <positive integer>]
-              [--pmvs-csize < positive integer>]
-              [--pmvs-threshold <float: -1.0 <= x <= 1.0>]
-              [--pmvs-wsize <positive integer>]
-              [--pmvs-min-images <positive integer>]
-              [--pmvs-num-cores <positive integer>]
-              [--mesh-size <positive integer>]
-              [--mesh-octree-depth <positive integer>]
-              [--mesh-samples <float >= 1.0>]
-              [--mesh-solver-divide <positive integer>]
-              [--texturing-data-term <string>]
-              [--texturing-outlier-removal-type <string>]
-              [--texturing-skip-visibility-test]
-              [--texturing-skip-global-seam-leveling]
-              [--texturing-skip-local-seam-leveling]
-              [--texturing-skip-hole-filling] [--texturing-keep-unseen-faces]
-              [--gcp <path string>] [--use-exif]
-              [--orthophoto-resolution <float > 0.0>] [--zip-results]
-              [--verbose] [--time]
+usage: run.py [options] <project name>
 
 OpenDroneMap
 
+positional arguments:
+  <project name>        Name of Project (i.e subdirectory of projects folder)
+
 optional arguments:
   -h, --help            show this help message and exit
-  --images <string>, -i <string>
+  --images <path>, -i <path>
                         Path to input images
-  --project-path <string>
-                        Path to the project to process
+  --project-path <path>
+                        Path to the project folder
   --resize-to <integer>
                         resizes images by the largest side
   --start-with <string>, -s <string>
@@ -84,13 +58,13 @@ optional arguments:
                         value, prefering the Neighbors parameter. Default: 8
   --matcher-distance <integer>
                         Distance threshold in meters to find pre-matching
-                        images based on GPS exif data. Set to 0 to skip pre-
-                        matching. Default: 0
+                        images based on GPS exif data. Set both matcher-
+                        neighbors and this to 0 to skip pre-matching. Default:
+                        0
   --opensfm-processes <positive integer>
                         The maximum number of processes to use in dense
-                        reconstruction. Default: 9
-  --use-opensfm-pointcloud
-                        Use OpenSfM to compute the point cloud instead of PMVS
+                        reconstruction. Default: 16
+  --use-pmvs            Use pmvs to compute point cloud alternatively
   --cmvs-maxImages <integer>
                         The maximum number of images per cluster. Default: 500
   --pmvs-level <positive integer>
@@ -98,7 +72,7 @@ optional arguments:
                         computation. see
                         http://www.di.ens.fr/pmvs/documentation.html for more
                         pmvs documentation. Default: 1
-  --pmvs-csize < positive integer>
+  --pmvs-csize <positive integer>
                         Cell size controls the density of
                         reconstructionsDefault: 2
   --pmvs-threshold <float: -1.0 <= x <= 1.0>
@@ -118,9 +92,9 @@ optional arguments:
                         general. Default: 3
   --pmvs-num-cores <positive integer>
                         The maximum number of cores to use in dense
-                        reconstruction. Default: 9
+                        reconstruction. Default: 16
   --mesh-size <positive integer>
-                        The maximum vertex count of the output mesh. Set to 0 for no decimation. Default:
+                        The maximum vertex count of the output mesh Default:
                         100000
   --mesh-octree-depth <positive integer>
                         Oct-tree depth used in the mesh reconstruction,
@@ -138,7 +112,8 @@ optional arguments:
                         Data term: [area, gmi]. Default: gmi
   --texturing-outlier-removal-type <string>
                         Type of photometric outlier removal method: [none,
-                        gauss_damping, gauss_clamping]. Default: none
+                        gauss_damping, gauss_clamping]. Default:
+                        gauss_clamping
   --texturing-skip-visibility-test
                         Skip geometric visibility test. Default: False
   --texturing-skip-global-seam-leveling
@@ -151,6 +126,9 @@ optional arguments:
   --texturing-keep-unseen-faces
                         Keep faces in the mesh that are not seen in any
                         camera. Default: False
+  --texturing-tone-mapping <string>
+                        Turn on gamma tone mapping or none for no tone
+                        mapping. Choices are 'gamma' or 'none'. Default: none
   --gcp <path string>   path to the file containing the ground control points
                         used for georeferencing. Default: None. The file needs
                         to be on the following line format: easting northing
@@ -160,11 +138,32 @@ optional arguments:
   --orthophoto-resolution <float > 0.0>
                         Orthophoto ground resolution in pixels/meterDefault:
                         20.0
+  --orthophoto-target-srs <EPSG:XXXX>
+                        Target spatial reference for orthophoto creation. Not
+                        implemented yet. Default: None
+  --orthophoto-no-tiled
+                        Set this parameter if you want a stripped geoTIFF.
+                        Default: False
+  --orthophoto-compression <string>
+                        Set the compression to use. Note that this could break
+                        gdal_translate if you don't know what you are doing.
+                        Options: JPEG, LZW, PACKBITS, DEFLATE, LZMA, NONE.
+                        Default: DEFLATE
+  --orthophoto-bigtiff {YES,NO,IF_NEEDED,IF_SAFER}
+                        Control whether the created orthophoto is a BigTIFF or
+                        classic TIFF. BigTIFF is a variant for files larger
+                        than 4GiB of data. Options are YES, NO, IF_NEEDED,
+                        IF_SAFER. See GDAL specs:
+                        https://www.gdal.org/frmt_gtiff.html for more info.
+                        Default: IF_SAFER
+  --build-overviews     Build orthophoto overviews using gdaladdo.
   --zip-results         compress the results using gunzip
   --verbose, -v         Print additional messages to the console Default:
                         False
   --time                Generates a benchmark file with runtime info Default:
                         False
+  --version             Displays version number and exits.
+
 
 ```
 
