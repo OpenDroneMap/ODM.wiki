@@ -49,3 +49,6 @@ This run command is the same as in option 1 except you will specify `my_odm_imag
         my_odm_image
 
 You can see a breakdown in the section above. 
+
+## Checking & Changing default Docker settings (RAM and CPUs)
+Before running ODM it's advised to check that Docker is allocating sufficient resources to containers. In Windows this can be done in the 'Docker for Windows' program under the 'Advanced' tab.
