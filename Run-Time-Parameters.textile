@@ -1,4 +1,4 @@
-There are the following run time parameters that can be used to adjust the results.
+There are the following run time parameters that can be used to adjust the results. Note that these are for the `master` branch and may not be reflected in your build. Check `python run.py --help`. 
 ```
 usage: run.py [options] <project name>
 
