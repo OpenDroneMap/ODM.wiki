@@ -17,21 +17,21 @@ optional arguments:
                         resizes images by the largest side
   --start-with <string>, -s <string>
                         Can be one of: resize | opensfm | slam | cmvs | pmvs |
-                        odm_meshing | mvs_texturing | odm_georeferencing |
-                        odm_orthophoto
+                        odm_meshing | odm_25dmeshing | mvs_texturing |
+                        odm_georeferencing | odm_orthophoto
   --end-with <string>, -e <string>
                         Can be one of:resize | opensfm | slam | cmvs | pmvs |
-                        odm_meshing | mvs_texturing | odm_georeferencing |
-                        odm_orthophoto
+                        odm_meshing | odm_25dmeshing | mvs_texturing |
+                        odm_georeferencing | odm_orthophoto
   --rerun <string>, -r <string>
                         Can be one of:resize | opensfm | slam | cmvs | pmvs |
-                        odm_meshing | mvs_texturing | odm_georeferencing |
-                        odm_orthophoto
+                        odm_meshing | odm_25dmeshing | mvs_texturing |
+                        odm_georeferencing | odm_orthophoto
   --rerun-all           force rerun of all tasks
   --rerun-from <string>
                         Can be one of:resize | opensfm | slam | cmvs | pmvs |
-                        odm_meshing | mvs_texturing | odm_georeferencing |
-                        odm_orthophoto
+                        odm_meshing | odm_25dmeshing | mvs_texturing |
+                        odm_georeferencing | odm_orthophoto
   --video <string>      Path to the video file to process
   --slam-config <string>
                         Path to config file for orb-slam
@@ -63,7 +63,10 @@ optional arguments:
                         0
   --opensfm-processes <positive integer>
                         The maximum number of processes to use in dense
-                        reconstruction. Default: 16
+                        reconstruction. Default: 1
+  --use-25dmesh         Use a 2.5D mesh to compute the orthophoto. This option
+                        tends to provide better results for planar surfaces.
+                        Experimental.
   --use-pmvs            Use pmvs to compute point cloud alternatively
   --cmvs-maxImages <integer>
                         The maximum number of images per cluster. Default: 500
@@ -92,7 +95,7 @@ optional arguments:
                         general. Default: 3
   --pmvs-num-cores <positive integer>
                         The maximum number of cores to use in dense
-                        reconstruction. Default: 16
+                        reconstruction. Default: 6
   --mesh-size <positive integer>
                         The maximum vertex count of the output mesh Default:
                         100000
@@ -108,6 +111,15 @@ optional arguments:
                         solved in the surface reconstruction step. Increasing
                         this value increases computation times slightly but
                         helps reduce memory usage. Default: 9
+  --mesh-remove-outliers <percent>
+                        Percentage of outliers to remove from the point set.
+                        Set to 0 to disable. Applies to 2.5D mesh only.
+                        Default: 2
+  --mesh-wlop-iterations <positive integer>
+                        Iterations of the Weighted Locally Optimal Projection
+                        (WLOP) simplification algorithm. Higher values take
+                        longer but produce a smoother mesh. Applies to 2.5D
+                        mesh only. Default: 35
   --texturing-data-term <string>
                         Data term: [area, gmi]. Default: gmi
   --texturing-outlier-removal-type <string>
@@ -135,6 +147,15 @@ optional arguments:
                         height pixelrow pixelcol imagename
   --use-exif            Use this tag if you have a gcp_list.txt but want to
                         use the exif geotags instead
+  --dem                 Use this tag to build a DEM using a progressive
+                        morphological filter in PDAL.
+  --dem-sample-radius <float>
+                        Minimum distance between samples for DEM generation.
+                        Default=1.0
+  --dem-resolution <float>
+                        Length of raster cell edges in X/Y units. Default: 2
+  --dem-radius <float>  Radius about cell center bounding points to use to
+                        calculate a cell value. Default: 0.5
   --orthophoto-resolution <float > 0.0>
                         Orthophoto ground resolution in pixels/meterDefault:
                         20.0
@@ -163,7 +184,6 @@ optional arguments:
   --time                Generates a benchmark file with runtime info Default:
                         False
   --version             Displays version number and exits.
-
 
 ```
 
