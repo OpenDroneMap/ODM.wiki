@@ -15,6 +15,8 @@ optional arguments:
                         Path to the project folder
   --resize-to <integer>
                         resizes images by the largest side
+  --skip-resize
+                        skips the resize step altogether and instead just copies the images into the resized folder
   --start-with <string>, -s <string>
                         Can be one of: resize | opensfm | slam | cmvs | pmvs |
                         odm_meshing | odm_25dmeshing | mvs_texturing |
