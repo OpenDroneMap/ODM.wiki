@@ -1,6 +1,6 @@
 The output from OpenDroneMap produces subfolders in the project folder.
 
-```
+
 |-- images/
     |-- img-1234.jpg
     |-- ...
