@@ -1,7 +1,6 @@
 The output from OpenDroneMap produces subfolders in the project folder.
 
-....
-
+```
 |-- images/
     |-- img-1234.jpg
     |-- ...
@@ -31,10 +30,7 @@ The output from OpenDroneMap produces subfolders in the project folder.
     |-- odm_orthophoto.tif              # Orthophoto GeoTiff
     |-- odm_orthophoto_log.txt          # Log file
     |-- gdal_translate_log.txt          # Log for georeferencing the png file
-|-- odm_dem/
-    |-- dsm.tif                         # Digital surface model geotiff
-    |-- dtm.tif                         # Digital terrain model geotiff
-
+```
 
 ## 3D Models
 
