@@ -30,6 +30,9 @@ The output from OpenDroneMap produces subfolders in the project folder.
     |-- odm_orthophoto.tif              # Orthophoto GeoTiff
     |-- odm_orthophoto_log.txt          # Log file
     |-- gdal_translate_log.txt          # Log for georeferencing the png file
+|-- odm_mesh/
+    |-- odm_dsm.tif                     # Digital Surface Model Geotiff - the tops of everything
+    |-- odm_dtm.tif                     # Digital Terrain Model Geotoff - the ground.
 ```
 
 ## 3D Models
