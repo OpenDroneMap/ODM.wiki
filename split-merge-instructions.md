@@ -26,7 +26,7 @@ export PYTHONPATH=$RUNPATH:$RUNPATH/SuperBuild/install/lib/python2.7/dist-packag
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$RUNPATH/SuperBuild/install/lib
 ```
 
-And make sure you have all the parameters you want to pass in the config.yaml file. You won't be able to put most of them into the command line. dtm, dsm, orthophoto-resolution, etc. 
+And make sure you have all the parameters you want to pass in the settings.yaml file. You won't be able to put most of them into the command line. dtm, dsm, orthophoto-resolution, etc. 
 
 ### setup.py
 
