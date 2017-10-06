@@ -1,6 +1,6 @@
 Welcome to the OpenDroneMap wiki!
 
-OpenDroneMap is a tool to postprocess small Unmanned Aerial Vehicle (sUAS), balloon, kite, and street view data to geographic data. With the current update, we are adding the ability to create orthophotos from drone, balloon, and kite imagery which has GPS ephemeris.
+OpenDroneMap is a tool to postprocess small Unmanned Aerial Vehicle (sUAS), balloon, kite, and street view data to geographic data, including point clouds, meshes, digital terrain models, digital surface models, and orthophotos from drone, balloon, and kite imagery which has GPS ephemeris or scenes that include ground control points.
 
 ### Table of Contents:
 
