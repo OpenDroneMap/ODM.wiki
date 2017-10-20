@@ -21,7 +21,7 @@ You should also place/find the GCPs evenly around your survey area.
 
 The `gcp_list.txt` file must then be created in the base of your project folder:
 
-The format of the GCP file is simple. The header line is a description of the coordinate system: either a UTM specification written as "WGS84 UTM xx\<N\\S\>" or a coordinate system definition in any format the GDAL library can understand. [Link](http://www.gdal.org/classOGRSpatialReference.html#aec3c6a49533fe457ddc763d699ff8796). **We recommend using EPSG:n codes**. Subsequent lines are the X, Y & Z coordinate in your coordinate system, your associated pixel and line number in the image, and the image name itself:
+The format of the GCP file is simple. The header line is a description of the coordinate system: either a UTM specification written as "WGS84 UTM xx\<N\\S\>" or a coordinate system definition in any format the GDAL library can understand. [Link](http://www.gdal.org/classOGRSpatialReference.html#aec3c6a49533fe457ddc763d699ff8796). **We recommend using EPSG:n codes**. Please note that currently angular coordinates (like lat/lon) do not work. Subsequent lines are the X, Y & Z coordinate in your coordinate system, your associated pixel and line number in the image, and the image name itself:
 ```
 coordinate system description
 x1 y1 z1 pixelx1 pixely1 imagename1
