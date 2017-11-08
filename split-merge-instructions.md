@@ -47,7 +47,6 @@ n in each of these is an integer. See https://github.com/OpenDroneMap/OpenDroneM
 python setup.py ~/ODMProjects/tanzania/ninehimages/ --min-num-features 8000 --num-cores 16
 ```
 
-For what it's worth, I commented line 119 in setup.py, and copied the images subdirectory in my project to "images_resize". In this way I used the full-sized images for texturing/ortho reconstruction. 
 
 ### run_matching.py
 
