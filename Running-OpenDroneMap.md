@@ -35,7 +35,8 @@ WGS84 UTM 10N
 544157.7 5320899.2 5 4193 1552 IMG_0585.jpg
 544033.4 5320876.0 5 1606 2763 IMG_0690.jpg
 ```
-
 Given the recommendations above, your file should have a minimum of 15 lines after the header (5 points with 3 images to each point).
+
+Make sure that filenames match exactly, the GCP file is case-sensitive (if a file is named `IMG_0525.jpg`, writing `IMG_0525.JPG` will not work and the point will be ignored).
 
 Note: if you use a GCP file, then the images in the images_resize folder in your project will have coordinates in the EXIF data. 
