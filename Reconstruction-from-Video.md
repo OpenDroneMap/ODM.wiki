@@ -64,9 +64,9 @@ We are now ready to run the OpenDroneMap pipeline from a video.  For this we nee
 
 Put the video and the `config.yaml` file on an empty folder.  Then run OpenDroneMap using the following command
 ```
-python run.py --project-path PROJECT_PATH --video VIDEO.mp4 --slam-config config.yaml --resize-to VIDEO_WIDTH
+python run.py --project-path PROJECT_PATH --video VIDEO.mp4 --slam-config config.yaml --resize-to VIDEO_WIDTH PROJECT_NAME
 ```
-where `PROJECT_PATH` is the path to the folder containing the video and config file, `VIDEO.mp4` is the name of your video, and `VIDEO_WIDTH` is the width of the video (for example, 1920 for an HD video).
+where `PROJECT_PATH` is the path to the folder containing the video and config file, `VIDEO.mp4` is the name of your video, and `VIDEO_WIDTH` is the width of the video (for example, 1920 for an HD video). `PROJECT_NAME` is the name your project, a folder under `PROJECT_PATH`.
 
 That command will run the pipeline starting with SLAM and continuing with stereo matching and mesh reconstruction and texturing.
 
