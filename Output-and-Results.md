@@ -25,7 +25,7 @@ The output from OpenDroneMap produces subfolders in the project folder.
     |-- odm_georeferenced_model.csv     # XYZ format point cloud
     |-- odm_georeferencing_log.txt      # Georeferencing log
     |-- odm_georeferencing_utm_log.txt  # Log for the extract_utm portion
-|-- odm_georeferencing/
+|-- odm_orthophoto/
     |-- odm_orthophoto.png              # Orthophoto image (no coordinates)
     |-- odm_orthophoto.tif              # Orthophoto GeoTiff
     |-- odm_orthophoto_log.txt          # Log file
