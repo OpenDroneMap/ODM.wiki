@@ -14,26 +14,25 @@ optional arguments:
   --project-path <path>
                         Path to the project folder
   --resize-to <integer>
-                        resizes images by the largest side
-  --skip-resize
-                        skips the resize step altogether and instead just copies the images into the resized folder
+                        resizes images by the largest side for opensfm. Set to
+                        -1 to disable. Default: 2048
   --start-with <string>, -s <string>
                         Can be one of: resize | opensfm | slam | cmvs | pmvs |
                         odm_meshing | odm_25dmeshing | mvs_texturing |
-                        odm_georeferencing | odm_orthophoto
+                        odm_georeferencing | odm_dem | odm_orthophoto
   --end-with <string>, -e <string>
                         Can be one of:resize | opensfm | slam | cmvs | pmvs |
                         odm_meshing | odm_25dmeshing | mvs_texturing |
-                        odm_georeferencing | odm_orthophoto
+                        odm_georeferencing | odm_dem | odm_orthophoto
   --rerun <string>, -r <string>
                         Can be one of:resize | opensfm | slam | cmvs | pmvs |
                         odm_meshing | odm_25dmeshing | mvs_texturing |
-                        odm_georeferencing | odm_orthophoto
+                        odm_georeferencing | odm_dem | odm_orthophoto
   --rerun-all           force rerun of all tasks
   --rerun-from <string>
                         Can be one of:resize | opensfm | slam | cmvs | pmvs |
                         odm_meshing | odm_25dmeshing | mvs_texturing |
-                        odm_georeferencing | odm_orthophoto
+                        odm_georeferencing | odm_dem | odm_orthophoto
   --video <string>      Path to the video file to process
   --slam-config <string>
                         Path to config file for orb-slam
@@ -45,12 +44,6 @@ optional arguments:
                         Minimum number of features to extract per image. More
                         features leads to better results but slower execution.
                         Default: 4000
-  --matcher-threshold <percent>
-                        Ignore matched keypoints if the two images share less
-                        than <float> percent of keypoints. Default: 2.0
-  --matcher-ratio <float>
-                        Ratio of the distance to the next best matched
-                        keypoint. Default: 0.6
   --matcher-neighbors <integer>
                         Number of nearest images to pre-match based on GPS
                         exif data. Set to 0 to skip pre-matching. Neighbors
@@ -63,9 +56,16 @@ optional arguments:
                         images based on GPS exif data. Set both matcher-
                         neighbors and this to 0 to skip pre-matching. Default:
                         0
+  --use-fixed-camera-params
+                        Turn off camera parameter optimization during bundler
   --opensfm-processes <positive integer>
                         The maximum number of processes to use in dense
-                        reconstruction. Default: 1
+                        reconstruction. Default: 16
+  --use-hybrid-bundle-adjustment
+                        Run local bundle adjustment for every image added to
+                        the reconstruction and a global adjustment every 100
+                        images. Speeds up reconstruction for very large
+                        datasets.
   --use-25dmesh         Use a 2.5D mesh to compute the orthophoto. This option
                         tends to provide better results for planar surfaces.
                         Experimental.
@@ -97,7 +97,7 @@ optional arguments:
                         general. Default: 3
   --pmvs-num-cores <positive integer>
                         The maximum number of cores to use in dense
-                        reconstruction. Default: 6
+                        reconstruction. Default: 16
   --mesh-size <positive integer>
                         The maximum vertex count of the output mesh Default:
                         100000
@@ -149,8 +149,6 @@ optional arguments:
                         height pixelrow pixelcol imagename
   --use-exif            Use this tag if you have a gcp_list.txt but want to
                         use the exif geotags instead
-  --dem                 Use this tag to build a DEM using a progressive
-                        morphological filter in PDAL.
   --dtm                 Use this tag to build a DTM (Digital Terrain Model,
                         ground only) using a progressive morphological filter.
                         Check the --dem* parameters for fine tuning.
@@ -164,9 +162,9 @@ optional arguments:
                         generated with progressively bigger radius using the
                         inverse distance weighted (IDW) algorithm and merged
                         together. Remaining gaps are then merged using nearest
-                        neighbor interpolation. generation. Default=4
+                        neighbor interpolation. Default=4
   --dem-resolution <float>
-                        Length of raster cell edges in X/Y units. Default: 0.1
+                        Length of raster cell edges in meters. Default: 0.1
   --dem-maxangle <positive float>
                         Points that are more than maxangle degrees off-nadir
                         are discarded. Default: 20
@@ -174,6 +172,14 @@ optional arguments:
                         Points that deviate more than maxsd standard
                         deviations from the local mean are discarded. Default:
                         2.5
+  --dem-initial-distance <positive float>
+                        Used to classify ground vs non-ground points. Set this
+                        value to account for Z noise in meters. If you have an
+                        uncertainty of around 15 cm, set this value large
+                        enough to not exclude these points. Too small of a
+                        value will exclude valid ground points, while too
+                        large of a value will misclassify non-ground points
+                        for ground ones. Default: 0.15
   --dem-approximate     Use this tag use the approximate progressive
                         morphological filter, which computes DEMs faster but
                         is not as accurate.
@@ -218,6 +224,7 @@ optional arguments:
   --time                Generates a benchmark file with runtime info Default:
                         False
   --version             Displays version number and exits.
+
 
 ```
 
