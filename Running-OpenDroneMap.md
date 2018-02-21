@@ -40,3 +40,5 @@ Given the recommendations above, your file should have a minimum of 15 lines aft
 Make sure that filenames match exactly, the GCP file is case-sensitive (if a file is named `IMG_0525.jpg`, writing `IMG_0525.JPG` will not work and the point will be ignored).
 
 Note: if you use a GCP file, then the images in the images_resize folder in your project will have coordinates in the EXIF data. 
+
+You can read the specification of the Ground Control Points file format here: https://github.com/mapillary/OpenSfM/blob/master/doc/source/gcp.rst
