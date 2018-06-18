@@ -1,3 +1,8 @@
+***
+## For the latest documentation, visit http://docs.opendronemap.org
+### The wiki is here only for historical reference purposes and is no longer up to date!
+***
+
 ## How to install OpenDroneMap
 
 Prerequisites:
