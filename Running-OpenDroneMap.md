@@ -1,3 +1,8 @@
+***
+## For the latest documentation, visit http://docs.opendronemap.org
+### The wiki is here only for historical reference purposes and is no longer up to date!
+***
+
 # Running ODM
 
 First make sure you have edit the settings.yaml file to your liking AND that you have properly set the environmental variables. 
