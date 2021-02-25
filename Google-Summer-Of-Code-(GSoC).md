@@ -7,6 +7,8 @@
 ## Ideas List
 * Rolling Shutter Correction Model  
 A rolling shutter correction model would be a first for a FOSS photogrammetry stack, and would bring the accuracy and quality of our products to the next level. It also allows for more efficient collects from the more common type of sensors (rolling shutter without mechanical shutters) that are found in entry-level sUAS platforms world-wide, increasing the accessibility of this technology.
+* Scale Constraints  
+Having Scale Constraints will take the accuracy and precision of our pointclouds (and thereby all further derived products) to the next level by allowing us to reconcile the reconstructed dimensions of a known object with its measured/known dimensions.
 * Add --epsg Parameter (https://github.com/OpenDroneMap/ODM/issues/1050)  
 Coordinate system customization is one of those features that is critical to the maturation of a system. Many applications just deal with WGS84 lat/lon or spherical mercator, but being able to produce orthos in any coordinate system makes integrations much easier. Very valuable feature.
 * Optimize Raster Outputs (https://github.com/OpenDroneMap/ODM/issues/1040)  
