@@ -5,9 +5,9 @@
 ***
 # 2021
 ## Ideas List
-* Rolling Shutter Correction Model  
+* Rolling Shutter Correction Model (https://community.opendronemap.org/t/resources-on-rolling-shutter-correction/3663)  
 A rolling shutter correction model would be a first for a FOSS photogrammetry stack, and would bring the accuracy and quality of our products to the next level. It also allows for more efficient collects from the more common type of sensors (rolling shutter without mechanical shutters) that are found in entry-level sUAS platforms world-wide, increasing the accessibility of this technology.
-* Scale Constraints  
+* Scale Constraints (https://community.opendronemap.org/t/scale-constraint/3622)   
 Having Scale Constraints will take the accuracy and precision of our pointclouds (and thereby all further derived products) to the next level by allowing us to reconcile the reconstructed dimensions of a known object with its measured/known dimensions.
 * Add --epsg Parameter (https://github.com/OpenDroneMap/ODM/issues/1050)  
 Coordinate system customization is one of those features that is critical to the maturation of a system. Many applications just deal with WGS84 lat/lon or spherical mercator, but being able to produce orthos in any coordinate system makes integrations much easier. Very valuable feature.
@@ -15,9 +15,9 @@ Coordinate system customization is one of those features that is critical to the
 Good tiling support is also always important. It helps with ingestion into GIS viewers, keeps file sizes down and eases integration with machine learning training. User control over compression and output settings is great too.
 * Corner Point Coordinates for Input Images (https://github.com/OpenDroneMap/ODM/issues/1028)  
 Exporting image polygons in a way that can be pulled into GIS viewers is a very valuable tool. Not only does it give you an easy way to view coverage, but it also lets you do some analysis tasks in a natural way. For instance, you can see how a bundle adjustment changed your ground footprints very easily this way. A lot of these formats let you attach attributes to polygons, so I’ve found it to be a nice way to visualize reprojection error by having a GIS program color code your footprint polygons according to their error in the bundle adjustment.
-* Mission Planning Experience  
+* Mission Planning Experience (https://community.opendronemap.org/t/mission-planning/194)  
 A big dream, and a bit of a stretch, but something that is asked quite consistently by the community of OpenDroneMap is an integrated Flight Planning experience.
-* QGIS Plugin/Integration
+* QGIS Plugin/Integration (https://community.opendronemap.org/t/qgis-integration/191)   
 This is another big dream that gets asked on the forums by the community, but most envision a means to integrate QGIS into the ODM stack to not only view products/projects seamlessly (possible with PDAL and other improvements in QGIS 3.18+), but also to initiate projects, perform analyses (band indices, etc), all from within their GIS.
 * "Help Wanted" GitHub Issue Grab-Bag (https://github.com/OpenDroneMap/ODM/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)  
 We have a number of feature requests and issues that are marked "help wanted". If you feel like they could be of value to the community and they interest you, please select one (or as many as you'd like!).  
