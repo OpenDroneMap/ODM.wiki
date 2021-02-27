@@ -19,6 +19,8 @@ Exporting image polygons in a way that can be pulled into GIS viewers is a very 
 A big dream, and a bit of a stretch, but something that is asked quite consistently by the community of OpenDroneMap is an integrated Flight Planning experience.
 * QGIS Plugin/Integration (https://community.opendronemap.org/t/qgis-integration/191)   
 This is another big dream that gets asked on the forums by the community, but most envision a means to integrate QGIS into the ODM stack to not only view products/projects seamlessly (possible with PDAL and other improvements in QGIS 3.18+), but also to initiate projects, perform analyses (band indices, etc), all from within their GIS.
+* OpenCL Acceleration (https://community.opendronemap.org/t/gpu-programming-and-overview-assistance/5526/20?u=saijin_naib)  
+Having OpenCL/POCL acceleration for any and all components within our pipeline that can have it should speed up our processing significantly.
 * "Help Wanted" GitHub Issue Grab-Bag (https://github.com/OpenDroneMap/ODM/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)  
 We have a number of feature requests and issues that are marked "help wanted". If you feel like they could be of value to the community and they interest you, please select one (or as many as you'd like!).  
 * Feedback Community Grab-Bag (https://community.opendronemap.org/c/feedback/17)  
