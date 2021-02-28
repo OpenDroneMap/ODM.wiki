@@ -23,6 +23,8 @@ This is another big dream that gets asked on the forums by the community, but mo
 Having OpenCL/POCL acceleration for any and all components within our pipeline that can have it should speed up our processing significantly.
 * "Help Wanted" GitHub Issue Grab-Bag (https://github.com/OpenDroneMap/ODM/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)  
 We have a number of feature requests and issues that are marked "help wanted". If you feel like they could be of value to the community and they interest you, please select one (or as many as you'd like!).  
+* Additional Feature Detection Algorithms (https://community.opendronemap.org/t/opencv-4-5-x-include-additional-feature-detection-algorithms/5834)  
+With our recent upgrades and sync to OpenCV 4.5.x, we have the opportunity to explore new Feature Detection Algorithms like ORB, potentially sped up by OpenCL/POCL work as in the above Idea.  
 * Feedback Community Grab-Bag (https://community.opendronemap.org/c/feedback/17)  
 We also have a number of community ideas, requests, and musings here. As per above, if you see one (or some!) you like and are interested by, please let us know in your application!
 * None of the above  
