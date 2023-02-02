@@ -152,12 +152,6 @@ optional arguments:
                         (meters). Default: 18.0
   --texturing-data-term <string>
                         Data term: [area, gmi]. Default: gmi
-  --texturing-nadir-weight <integer: 0 <= x <= 32>
-                        Affects orthophotos only. Higher values result in
-                        sharper corners, but can affect color distribution and
-                        blurriness. Use lower values for planar areas and
-                        higher values for urban areas. The default value works
-                        well for most scenarios. Default: 16
   --texturing-outlier-removal-type <string>
                         Type of photometric outlier removal method: [none,
                         gauss_damping, gauss_clamping]. Default:
