@@ -150,8 +150,6 @@ optional arguments:
   --smrf-window <positive float>
                         Simple Morphological Filter window radius parameter
                         (meters). Default: 18.0
-  --texturing-data-term <string>
-                        Data term: [area, gmi]. Default: gmi
   --texturing-outlier-removal-type <string>
                         Type of photometric outlier removal method: [none,
                         gauss_damping, gauss_clamping]. Default:
@@ -227,9 +225,7 @@ optional arguments:
   --build-overviews     Build orthophoto overviews using gdaladdo.
   --verbose, -v         Print additional messages to the console Default:
                         False
-  --time                Generates a benchmark file with runtime info Default:
-                        False
-  --version             Displays version number and exits.
+   --version             Displays version number and exits.
   --split <positive integer>
                         Average number of images per submodel. When splitting
                         a large dataset into smaller submodels, images are
