@@ -13,9 +13,6 @@ optional arguments:
                         Path to input images
   --project-path <path>
                         Path to the project folder
-  --resize-to <integer>
-                        resizes images by the largest side for opensfm. Set to
-                        -1 to disable. Default: 2048
   --end-with <string>, -e <string>
                         Can be one of:dataset | split | merge | opensfm | mve
                         | odm_filterpoints | odm_meshing | mvs_texturing |
@@ -57,11 +54,6 @@ optional arguments:
                         The maximum number of processes to use in various
                         processes. Peak memory requirement is ~1GB per thread
                         and 2 megapixel image resolution. Default: 4
-  --depthmap-resolution <positive float>
-                        Controls the density of the point cloud by setting the
-                        resolution of the depthmap images. Higher values take
-                        longer to compute but produce denser point clouds.
-                        Default: 640
   --opensfm-depthmap-min-consistent-views <integer: 2 <= x <= 9>
                         Minimum number of views that should reconstruct a
                         point for it to be valid. Use lower values if your
@@ -150,25 +142,16 @@ optional arguments:
   --smrf-window <positive float>
                         Simple Morphological Filter window radius parameter
                         (meters). Default: 18.0
-  --texturing-outlier-removal-type <string>
-                        Type of photometric outlier removal method: [none,
-                        gauss_damping, gauss_clamping]. Default:
-                        gauss_clamping
   --texturing-skip-visibility-test
                         Skip geometric visibility test. Default: False
   --texturing-skip-global-seam-leveling
                         Skip global seam leveling. Useful for IR data.Default:
                         False
-  --texturing-skip-local-seam-leveling
-                        Skip local seam blending. Default: False
   --texturing-skip-hole-filling
                         Skip filling of holes in the mesh. Default: False
   --texturing-keep-unseen-faces
                         Keep faces in the mesh that are not seen in any
                         camera. Default: False
-  --texturing-tone-mapping <string>
-                        Turn on gamma tone mapping or none for no tone
-                        mapping. Choices are 'gamma' or 'none'. Default: none
   --gcp <path string>   path to the file containing the ground control points
                         used for georeferencing. Default: None. The file needs
                         to be on the following line format: easting northing
@@ -223,8 +206,6 @@ optional arguments:
                         polygon can be useful for stitching seamless mosaics
                         with multiple overlapping orthophotos. Default: False
   --build-overviews     Build orthophoto overviews using gdaladdo.
-  --verbose, -v         Print additional messages to the console Default:
-                        False
    --version             Displays version number and exits.
   --split <positive integer>
                         Average number of images per submodel. When splitting
